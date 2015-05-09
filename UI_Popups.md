@@ -7,9 +7,11 @@ For exapmle you can find information on how the images are sliced, adjust the sl
 
 When this popup is opened it can only be closed by clicking cancel as to not disturb the editing process if an accidental click is made outside of its area.
 
-Each popup has the same generl layout and we shal go over these now based off of this image![Color Popup](https://raw.githubusercontent.com/alexzielenski/ThemeEngine/screenshots/screens/pop-color.png)
+Each popup has the same general layout and we shall go over these now based off of this image:
 
-The left hand side is the Preview window (excluding [gradient](https://github.com/alexzielenski/ThemeEngine/wiki/UI_Popups#gradient)). The right hand side is what shall be called the asset inspector. This part contains a wealth of information and settings that can be changed for the content type. On the bottom right are the Cancel, Save. Save will save the changes you have made to the item and cancel will close it without saving any of your changes. (Be warned there is no verification for clicking cancel if you have made changes all information will be immediately lost.)
+![Color Popup](https://raw.githubusercontent.com/alexzielenski/ThemeEngine/screenshots/screens/pop-color.png)
+
+The left hand side is the Preview window (excluding [gradient](https://github.com/alexzielenski/ThemeEngine/wiki/UI_Popups#gradient)). The right hand side is the asset inspector. This part contains a wealth of information and settings that can be changed for the content type. On the bottom right are the Cancel, Save. Save will save the changes you have made to the item and cancel will close it without saving any of your changes. (Be warned there is no verification for clicking cancel if you have made changes all information will be immediately lost.)
 
 
 ### Popup Types
