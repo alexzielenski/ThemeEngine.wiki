@@ -28,6 +28,6 @@ Images can also be replaced by drag and drop from the window also if you are not
 
 
 ##### Statusbar:
-![Statusbar](https://raw.githubusercontent.com/alexzielenski/ThemeEngine/screenshots/screens/Statusbar.png)
+![Statusbar](https://raw.githubusercontent.com/alexzielenski/ThemeEngine/screenshots/screens/statusbar.png)
 
 The statusbar is 98% information for selected content in the [Main Content Window](https://github.com/alexzielenski/ThemeEngine/wiki/UI_Basics#main-content-window), 2% zoom slider. Currently the zoom slider doesnt work as you would think, it does not zoom images as it does in finder it only zooms the image to its max size.
