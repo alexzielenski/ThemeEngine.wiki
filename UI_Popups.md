@@ -11,7 +11,58 @@ Each popup has the same general layout and we shall go over these now based off 
 
 ![Color Popup](https://raw.githubusercontent.com/alexzielenski/ThemeEngine/screenshots/screens/pop-color.png)
 
-The left hand side is the Preview window (excluding [gradient](https://github.com/alexzielenski/ThemeEngine/wiki/UI_Popups#gradient)). The right hand side is the asset inspector. This part contains a wealth of information and settings that can be changed for the content type. On the bottom right are the Cancel, Save. Save will save the changes you have made to the item and cancel will close it without saving any of your changes. (Be warned there is no verification for clicking cancel if you have made changes all information will be immediately lost.)
+The left hand side is the Preview window (excluding [gradient](https://github.com/alexzielenski/ThemeEngine/wiki/UI_Popups#gradient) and [effect](https://github.com/alexzielenski/ThemeEngine/wiki/UI_Popups#effect)). The right hand side is the asset inspector. This part contains a wealth of information and settings that can be changed for the content type. On the bottom right are the Cancel, Save. Save will save the changes you have made to the item and cancel will close it without saving any of your changes. (Be warned there is no verification for clicking cancel if you have made changes all information will be immediately lost.)
+
+There is one panel in the Asset Inspector that is the same thorughout all the different types of content and that is the Info panel.
+
+![Inspector Info](https://raw.githubusercontent.com/alexzielenski/ThemeEngine/screenshots/screens/inspect-info.png)
+
+Lets go through each item listed here.
+###### Type:
+one part
+nine part
+effect
+animation
+three part horizontal
+gradient
+three part vertical
+sixpart
+###### State:
+disabled
+rollover
+pressed
+normal
+###### Scale:
+1
+2
+###### Layer:
+pattern overlay
+base
+highlight
+###### Idiom:
+universal
+###### Size:
+mini
+small
+regular
+###### Value:
+on
+off
+mixed
+###### Presentation:
+active
+inactive
+###### Dimension 1:
+0
+###### Dimension 2:
+0
+###### Direction:
+horizontal
+pointing up
+pointing right
+pointing left
+pointing down
+
 
 
 ### Popup Types
@@ -37,5 +88,4 @@ This is probably the most common popup that you will encounter in this app. To b
 
 #### Gradient
 ![Gradient Popup](https://raw.githubusercontent.com/alexzielenski/ThemeEngine/screenshots/screens/pop-gradient.png)
-
 
